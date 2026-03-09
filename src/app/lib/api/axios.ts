@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "",
+  baseURL: "https://www.thecocktaildb.com/api/json/v1/1/",
   timeout: 5000,
 });
 
