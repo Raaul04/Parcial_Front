@@ -1,0 +1,58 @@
+
+.tituloLista {
+    text-align: center;
+    margin: 24px 0 16px;
+    font-size: 24px;
+    color: #1f2937;
+}
+
+.idLista {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin: 0 auto 14px;
+    padding: 12px;
+    max-width: 860px;
+    background-color: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+
+}
+
+.imagenLista {
+    display: flex;
+    width: 420px;
+    height: auto;
+    border-radius: 8px;
+}
+.bebidalista {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+    color: #1f2937;
+
+}
+.botonVolver {
+    display: flex;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: #1f2937;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.botonVolver:hover {
+    background-color: #111827;
+}
+.botonEliminar {
+    display: flex;
+    padding: 8px 12px;
+    background-color: #e11d48;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}

@@ -4,15 +4,16 @@ import { useEffect, useState } from 'react';
 import { useRouter, useSearchParams } from 'next/navigation';
 import { getCocktails } from '@/app/lib/api/cocktail';
 import { Cocktail } from '@/app/types';
+import { uselista } from '@/context/ListContext';
 
 const CocktailPage = () => {
     const router = useRouter();
     const searchParams = useSearchParams();
     const name = searchParams.get('name')?.trim() ?? '';
-
     const [loading, setLoading] = useState(false);
     const [results, setResults] = useState<Cocktail[]>([]);
- 
+
+
 
     useEffect(() => {
         const nameLimpio = name.trim();
@@ -29,11 +30,39 @@ const CocktailPage = () => {
             .catch(() => setResults([]))
             .finally(() => setLoading(false));
     }, [name]);
+    const { addLista, addFavorito } = uselista();
+
+
+
 
     return (
         <div className="cocktailcontainer">
             <div className="cocktailpage">
                 <h1 className="cocktailtitle">Cockteles</h1>
+
+                <button
+                    className='cocktail-button'
+                    onClick={() => {
+                        router.push('/AddCocktel');
+                    }}
+
+                >
+
+                    Ir a AddList
+
+                </button>
+
+                <button
+                    className='cocktail-button'
+                    onClick={() => {
+                        router.push('/favoritos');
+                    }}
+
+                >
+
+                    Ir a Favoritos
+
+                </button>
 
                 {loading && <p className="LOADING">Buscando...</p>}
 
@@ -58,7 +87,36 @@ const CocktailPage = () => {
                                 Ver detalle
                             </button>
 
-                            
+                            <button
+                                className='cocktail-button'
+                                onClick={() => {
+                                    addLista(
+                                        cocktail
+                                    );
+                                }}
+
+                            >
+
+                                Añadir Lista
+
+                            </button>
+
+                            <button
+                                className='cocktail-button'
+                                onClick={() => {
+                                    // Guardamos por separado en la colección de favoritos.
+                                    addFavorito(
+                                        cocktail
+                                    );
+                                }}
+
+                            >
+
+                                Añadir Favorito
+
+                            </button>
+
+
                         </div>
                     ))}
                 </div>

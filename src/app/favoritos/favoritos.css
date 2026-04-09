@@ -1,0 +1,92 @@
+.favoritosContainer {
+	width: min(1000px, 92%);
+	margin: 24px auto;
+}
+
+.favoritosTitulo {
+	margin: 0 0 16px;
+	text-align: center;
+}
+
+.favoritosVacio {
+	display: grid;
+	gap: 10px;
+	text-align: center;
+	padding: 20px;
+	border: 1px dashed #2b2b2b;
+	background-color: #ffffffb3;
+	border-radius: 10px;
+}
+
+.favoritosLink {
+	width: fit-content;
+	margin: 0 auto;
+	padding: 10px 14px;
+	border-radius: 8px;
+	text-decoration: none;
+	background-color: #1f2937;
+	color: #fff;
+}
+
+.favoritoItem {
+	display: grid;
+	grid-template-columns: 140px 1fr auto;
+	align-items: center;
+	gap: 12px;
+	background-color: #fff;
+	border: 1px solid #d8d8d8;
+	border-radius: 10px;
+	padding: 10px;
+	margin-bottom: 12px;
+}
+
+.favoritoImagen {
+	width: 100%;
+	height: 100px;
+	object-fit: cover;
+	border-radius: 8px;
+}
+
+.favoritoNombre {
+	margin: 0 0 6px;
+	font-weight: 700;
+}
+
+.favoritoMeta {
+	margin: 0;
+	opacity: 0.8;
+}
+
+.favoritoAcciones {
+	display: grid;
+	gap: 8px;
+}
+
+.favoritosBtn {
+	border: none;
+	border-radius: 8px;
+	padding: 8px 12px;
+	cursor: pointer;
+	text-decoration: none;
+	text-align: center;
+	background-color: #1f2937;
+	color: #fff;
+}
+
+.favoritosBtn.quitar {
+	background-color: #b91c1c;
+}
+
+@media (max-width: 700px) {
+	.favoritoItem {
+		grid-template-columns: 1fr;
+	}
+
+	.favoritoImagen {
+		height: 180px;
+	}
+
+	.favoritoAcciones {
+		grid-template-columns: 1fr 1fr;
+	}
+}

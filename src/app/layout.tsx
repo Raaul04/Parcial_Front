@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Link from "next/link";
 import "./globals.css";
+import { ListProvider } from "@/context/ListContext";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -25,7 +27,25 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+        <ListProvider>
+          <div className="layoutContainer">
+            <h1 className="tituloLAYOUT">COCKTAILS</h1>
+            <div className="botonesLAYOUT">
+              <Link href="/" className="botonLAYOUT">
+                BUSQUEDA
+              </Link>
+              <Link href="/AddCocktel" className="botonLAYOUT">
+                LISTA NORMAL
+              </Link>
+              <Link href="/favoritos" className="botonLAYOUT">
+                FAVORITOS
+              </Link>
+
+            </div>
+          </div>
+          {children}
+
+        </ListProvider>
       </body>
     </html>
   );

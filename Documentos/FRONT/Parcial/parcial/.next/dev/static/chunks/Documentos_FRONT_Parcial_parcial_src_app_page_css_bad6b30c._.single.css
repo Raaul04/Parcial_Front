@@ -1,0 +1,56 @@
+/* [project]/Documentos/FRONT/Parcial/parcial/src/app/page.css [app-client] (css) */
+.container {
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  min-height: 100vh;
+  margin-bottom: 40px;
+  padding: 70px 20px 40px;
+  display: flex;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  box-shadow: 0 2px 10px #0000001a;
+}
+
+.titulo {
+  color: #222;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.Buscador {
+  gap: 10px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.input {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  flex: 1;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.button {
+  color: #fff;
+  cursor: pointer;
+  background-color: #007bff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 20px;
+  font-size: 16px;
+  transition: background-color .2s;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/*# sourceMappingURL=Documentos_FRONT_Parcial_parcial_src_app_page_css_bad6b30c._.single.css.map*/

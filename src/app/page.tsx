@@ -48,18 +48,18 @@ const Home=() => {
     <div className="container">
       <div className="card">
 
-        <h1 className="titulo">Cocktails</h1>
+        <h1 className="titulo">Busqueda</h1>
 
         <div className="Buscador">
           <input
             type="text"
-            placeholder="Buscar..."
+            placeholder="Cocktail..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             className="input"
           />
 
-          <button className="button" onClick={handleGoCocktails}>Buscar</button>
+          <button className="button" onClick={handleGoCocktails}>Ir</button>
 
           <button className="button" onClick={handleRandom}>Dime Algo Bonito</button>
         </div>

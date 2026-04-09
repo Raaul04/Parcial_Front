@@ -1,0 +1,48 @@
+/* [project]/Documentos/FRONT/Parcial/parcial/src/app/globals.css [app-client] (css) */
+body {
+  background-color: #affce3;
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.layoutContainer {
+  background-color: #fabada;
+  border: 1px solid #000;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 90%;
+  min-height: 120px;
+  margin-left: 50px;
+  padding: 16px 36px;
+  display: flex;
+}
+
+.tituloLAYOUT {
+  text-align: center;
+  margin: 0;
+  font-weight: bold;
+}
+
+.botonesLAYOUT {
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.botonLAYOUT {
+  color: #fff;
+  cursor: pointer;
+  background-color: #f0a500;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 14px;
+  font-size: 18px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+/*# sourceMappingURL=Documentos_FRONT_Parcial_parcial_src_app_globals_css_bad6b30c._.single.css.map*/
