@@ -1,6 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/Documentos/FRONT/Parcial/parcial/src/app/components/Cocktail.css"],"sourcesContent":[".cocktail{\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n  padding: 15px;\n  background: #f9f9f9;\n  border: 1px solid #eee;\n  border-radius: 6px;\n}\n\n.NombreCocktel {\n  margin: 0;\n  color: #222;\n}\n\n.cocktailinfo {\n  display: flex;\n  flex-direction: column;\n  gap: 10px;\n}\n\n.cocktailtext {\n  margin: 0;\n  line-height: 1.6;\n}\n\n.cocktail-card-ingredients {\n  margin: 6px 0 0 18px;\n  padding: 0;\n  line-height: 1.6;\n}\n\n.cocktailimagen {\n  border-radius: 8px;\n  max-width: 100%;\n  height: auto;\n  margin: 10px 0;\n}\n"],"names":[],"mappings":"AAAA;;;;;;;;;;AAUA;;;;;AAKA;;;;;;AAMA;;;;;AAKA;;;;;;AAMA"}}]
-}
